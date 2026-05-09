@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --ink:        #0d1117;
+  --ink-soft:   #24292f;
+  --ink-muted:  #57606a;
+  --ink-faint:  #8b949e;
+  --surface:    #ffffff;
+  --surface-2:  #f6f8fa;
+  --surface-3:  #eaeef2;
+  --border:     #d0d7de;
+  --border-2:   #e8ecf0;
+
+  --accent:     #0969da;
+  --accent-2:   #0550ae;
+  --accent-bg:  #ddf4ff;
+  --accent-glow: rgba(9,105,218,0.15);
+
+  --green:      #1a7f37;
+  --green-bg:   #dafbe1;
+  --red:        #cf222e;
+  --red-bg:     #ffebe9;
+  --orange:     #9a6700;
+  --orange-bg:  #fff8c5;
+  --purple:     #6e40c9;
+  --purple-bg:  #fbefff;
+
+  --shadow-sm:  0 1px 3px rgba(13,17,23,0.08);
+  --shadow-md:  0 4px 16px rgba(13,17,23,0.10);
+  --shadow-lg:  0 8px 32px rgba(13,17,23,0.14);
+  --shadow-xl:  0 20px 60px rgba(13,17,23,0.18);
+
+  --radius-sm:  6px;
+  --radius-md:  10px;
+  --radius-lg:  16px;
+  --radius-xl:  24px;
+
+  --font:       'Sora', sans-serif;
+  --mono:       'JetBrains Mono', monospace;
+
+  --nav-h:      60px;
+  --transition: 0.18s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font);
+  background: var(--surface-2);
+  color: var(--ink);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+button { font-family: var(--font); cursor: pointer; }
+input, textarea, select { font-family: var(--font); }
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--surface-2); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--ink-faint); }
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-12px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.5; }
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.fade-in    { animation: fadeIn  0.3s var(--transition) both; }
+.slide-in   { animation: slideIn 0.3s var(--transition) both; }
+
+/* Spinner */
+.spinner {
+  width: 20px; height: 20px;
+  border: 2px solid var(--border);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+  display: inline-block;
+}

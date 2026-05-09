@@ -1,0 +1,4 @@
+(library
+ (name uasz_lib)
+ (libraries dream yojson sqlite3 lwt unix str base64)
+ (preprocess (pps lwt_ppx)))

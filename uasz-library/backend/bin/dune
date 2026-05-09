@@ -1,0 +1,4 @@
+(executable
+ (name main)
+ (libraries uasz_lib dream lwt)
+ (preprocess (pps lwt_ppx)))

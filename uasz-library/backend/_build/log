@@ -1,0 +1,17 @@
+# dune exec ./bin/main.exe
+# OCAMLPARAM: unset
+# Shared cache: enabled-except-user-rules
+# Shared cache location: /home/mnck/.cache/dune/db
+# Workspace root:
+# /home/mnck/MNCK/Cours/Universitaire/Master/M1/S2/OCAML/Projects/uasz-library/backend
+# Auto-detected concurrency: 8
+# Dune context:
+#  { name = "default"
+#  ; kind = "default"
+#  ; profile = Dev
+#  ; merlin = true
+#  ; fdo_target_exe = None
+#  ; build_dir = In_build_dir "default"
+#  ; instrument_with = []
+#  }
+$ /home/mnck/.opam/5.1.1/bin/ocamlc.opt -config > /tmp/dune_615532_output
